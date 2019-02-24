@@ -19,3 +19,5 @@ The goal of this project is to create a physical version of a [space team](https
 [lighted triangle buttons](https://smile.amazon.com/EG-STARTS-Illuminated-Raspberry-Controller/dp/B01MZABGVC/ref=pd_day0_hl_21_17?_encoding=UTF8&pd_rd_i=B01MZABGVC&pd_rd_r=aa03564e-3808-11e9-a62e-358d4c5f0879&pd_rd_w=9eS9G&pd_rd_wg=IiQbz&pf_rd_p=ad07871c-e646-4161-82c7-5ed0d4c85b07&pf_rd_r=M46QD8J7QA0H2JJCM606&psc=1&refRID=M46QD8J7QA0H2JJCM606)
 
 [playstation buttons](https://smile.amazon.com/EG-Illuminated-Breathable-Automatic-Discoloration/dp/B06XKP688S/ref=pd_day0_hl_21_21?_encoding=UTF8&pd_rd_i=B06XKP688S&pd_rd_r=aa03564e-3808-11e9-a62e-358d4c5f0879&pd_rd_w=9eS9G&pd_rd_wg=IiQbz&pf_rd_p=ad07871c-e646-4161-82c7-5ed0d4c85b07&pf_rd_r=M46QD8J7QA0H2JJCM606&psc=1&refRID=M46QD8J7QA0H2JJCM606)
+
+[10 key pad](https://www.allelectronics.com/item/kp-12/12-button-keypad/1.html)
