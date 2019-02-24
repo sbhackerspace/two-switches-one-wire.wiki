@@ -9,3 +9,5 @@ The goal of this project is to create a physical version of a [space team](https
 [key and mushroom button combo](https://smile.amazon.com/URBEST-Momentary-Mushroom-Position-Rotary/dp/B01M0K8XY6/ref=pd_day0_hl_328_5/134-4664368-7325663?_encoding=UTF8&pd_rd_i=B01M0K8XY6&pd_rd_r=db9d1148-3800-11e9-a0bc-1d623743e79f&pd_rd_w=66xOP&pd_rd_wg=775ND&pf_rd_p=ad07871c-e646-4161-82c7-5ed0d4c85b07&pf_rd_r=8XBSK7QTJDRDT27JMQJC&psc=1&refRID=8XBSK7QTJDRDT27JMQJC)
 
 [Start Stop Box](https://www.amazon.com/BVPOW-Button-Surface-Waterproof-Dustproof/dp/B07C8GQKRK/ref=pd_sbs_328_10?_encoding=UTF8&pd_rd_i=B07C8GQKRK&pd_rd_r=b8d6a822-3808-11e9-a0bc-1d623743e79f&pd_rd_w=R5lup&pd_rd_wg=ct7aw&pf_rd_p=588939de-d3f8-42f1-a3d8-d556eae5797d&pf_rd_r=21MBM6D8TZ1Z1WTQPB4V&psc=1&refRID=21MBM6D8TZ1Z1WTQPB4V)
+
+[Knife Switch](https://www.amazon.com/BQLZR-Double-Safety-Disconnect-Switch/dp/B00IJ762EO/ref=sr_1_6?crid=2YCFXTTD5YOSR&keywords=knife+switch&qid=1550994683&s=industrial&sprefix=knife+swi%2Cindustrial%2C202&sr=1-6)
