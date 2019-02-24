@@ -25,3 +25,11 @@ The goal of this project is to create a physical version of a [space team](https
 [Bop-it rewired to take control of switches](https://www.amazon.com/Hasbro-7789-Bop-It/dp/B001TH8F1E)
 
 electrical outlet and bare wire / fork plug to close circuit. 
+
+microphone
+
+rotary pot
+
+linear pot
+
+sip/puff interface
