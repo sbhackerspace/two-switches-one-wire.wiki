@@ -11,3 +11,7 @@ The goal of this project is to create a physical version of a [space team](https
 [Start Stop Box](https://www.amazon.com/BVPOW-Button-Surface-Waterproof-Dustproof/dp/B07C8GQKRK/ref=pd_sbs_328_10?_encoding=UTF8&pd_rd_i=B07C8GQKRK&pd_rd_r=b8d6a822-3808-11e9-a0bc-1d623743e79f&pd_rd_w=R5lup&pd_rd_wg=ct7aw&pf_rd_p=588939de-d3f8-42f1-a3d8-d556eae5797d&pf_rd_r=21MBM6D8TZ1Z1WTQPB4V&psc=1&refRID=21MBM6D8TZ1Z1WTQPB4V)
 
 [Knife Switch](https://www.amazon.com/BQLZR-Double-Safety-Disconnect-Switch/dp/B00IJ762EO/ref=sr_1_6?crid=2YCFXTTD5YOSR&keywords=knife+switch&qid=1550994683&s=industrial&sprefix=knife+swi%2Cindustrial%2C202&sr=1-6)
+
+[man buttons](https://smile.amazon.com/dp/B01M9J10VW/ref=sspa_dk_detail_3?psc=1&pd_rd_i=B01M9J10VW)
+
+[lighted push buttons](https://smile.amazon.com/dp/B01M0XPWGG/ref=sspa_dk_detail_5?psc=1&pd_rd_i=B01M0XPWGG&pd_rd_w=QiWFd&pf_rd_p=80559f3c-f83b-49c1-8a72-40f936e9df7a&pd_rd_wg=7fUdB&pf_rd_r=023717FQ9HAMHNWR7W6Z&pd_rd_r=7a21a5ad-3808-11e9-b07b-c7bfd0064ef8&smid=A3H7VB6FZ4M9FM)
