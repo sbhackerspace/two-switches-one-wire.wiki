@@ -28,8 +28,9 @@ electrical outlet and bare wire / fork plug to close circuit.
 
 microphone
 
-rotary pot
+[rotary pot] (https://www.digikey.com/product-detail/en/tt-electronics-bi/P170S-FC20BR10K/987-1318-ND/2408895)
 
-linear pot
+[linear pot] (https://www.digikey.com/product-detail/en/bourns-inc/PTL01-15W0-103B1/PTL01-15W0-103B1-ND/6605955)
 
 sip/puff interface
+
