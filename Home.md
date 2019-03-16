@@ -49,3 +49,5 @@ sip/puff interface
 [LED Tower indicator](https://www.amazon.com/LTA-205-Warning-Indicator-Industrial-Emergency/dp/B06XS9X953/ref=mp_s_a_1_4?keywords=signal+tower&qid=1552773403&s=gateway&sr=8-4)
 
 [rotary switch](https://smile.amazon.com/uxcell-Thread-Knurled-Selector-Rotary/dp/B00LUUIZTW/ref=sr_1_13?keywords=rotary+switch&qid=1552776088&s=gateway&sr=8-13)
+
+[balls-cheap computer speakers 5v, 1.5W x 2ch](https://www.amazon.com/dp/B00006B9WE)
