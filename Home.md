@@ -34,3 +34,11 @@ microphone
 
 sip/puff interface
 
+[mechanical timer knob switch, 2.5~10min](https://www.amazon.com/dp/B002RL9UYC)
+
+[HFT-style battery isolator](https://www.amazon.com/dp/B015GYB7FQ/)
+
+[5x 16mm E-stop](https://www.amazon.com/dp/B07L1NHCDK)
+
+[start/*STOP* table saw switch](https://www.amazon.com/dp/B00KPEEPAW) 
+
