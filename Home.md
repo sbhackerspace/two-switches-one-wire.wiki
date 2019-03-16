@@ -46,3 +46,4 @@ sip/puff interface
 
 [LED covered toggle switch](https://smile.amazon.com/Support-Cover-Rocker-Toggle-Switch/dp/B0154JY9QM/ref=sr_1_33_sspa?crid=3UB0HA7EH0T3C&keywords=covered+toggle&qid=1552773113&s=automotive&sprefix=covered+toggl%2Cautomotive%2C342&sr=1-33-spons&psc=1)
 
+[LED Tower indicator](https://www.amazon.com/LTA-205-Warning-Indicator-Industrial-Emergency/dp/B06XS9X953/ref=mp_s_a_1_4?keywords=signal+tower&qid=1552773403&s=gateway&sr=8-4)
