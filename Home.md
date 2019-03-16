@@ -42,3 +42,7 @@ sip/puff interface
 
 [start/*STOP* table saw switch](https://www.amazon.com/dp/B00KPEEPAW) 
 
+[LED Rocker switch](https://smile.amazon.com/yueton-Rocker-Toggle-Switch-Control/dp/B011U1NU90/ref=sr_1_6?keywords=led+rocker+switch&qid=1552772923&s=gateway&sr=8-6)
+
+[LED covered toggle switch](https://smile.amazon.com/Support-Cover-Rocker-Toggle-Switch/dp/B0154JY9QM/ref=sr_1_33_sspa?crid=3UB0HA7EH0T3C&keywords=covered+toggle&qid=1552773113&s=automotive&sprefix=covered+toggl%2Cautomotive%2C342&sr=1-33-spons&psc=1)
+
